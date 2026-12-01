@@ -1,63 +1,19 @@
 {
-  "generated_at": "2026-12-01T01:04:29+00:00",
+  "generated_at": "2026-12-01T18:38:47+00:00",
   "next_event": {
-    "title": "Core CPI Flash Estimate y/y",
+    "title": "ECB President Lagarde Speaks",
     "kind": "macro",
     "symbol": "XAUUSD",
     "impact": "medium",
-    "scheduled_at": "2026-12-01T10:00:00+00:00",
-    "blackout_start": "2026-12-01T09:55:00+00:00",
-    "blackout_end": "2026-12-01T10:15:00+00:00",
-    "forecast": "2.6%",
-    "previous": "2.5%"
+    "scheduled_at": "2026-12-02T08:40:00+00:00",
+    "blackout_start": "2026-12-02T08:35:00+00:00",
+    "blackout_end": "2026-12-02T08:55:00+00:00",
+    "forecast": null,
+    "previous": null
   },
   "in_blackout": false,
   "active_blackout": null,
   "upcoming": [
-    {
-      "title": "Core CPI Flash Estimate y/y",
-      "kind": "macro",
-      "symbol": "XAUUSD",
-      "impact": "medium",
-      "scheduled_at": "2026-12-01T10:00:00+00:00",
-      "blackout_start": "2026-12-01T09:55:00+00:00",
-      "blackout_end": "2026-12-01T10:15:00+00:00",
-      "forecast": "2.6%",
-      "previous": "2.5%"
-    },
-    {
-      "title": "CPI Flash Estimate y/y",
-      "kind": "macro",
-      "symbol": "XAUUSD",
-      "impact": "medium",
-      "scheduled_at": "2026-12-01T10:00:00+00:00",
-      "blackout_start": "2026-12-01T09:55:00+00:00",
-      "blackout_end": "2026-12-01T10:15:00+00:00",
-      "forecast": "3.8%",
-      "previous": "4.0%"
-    },
-    {
-      "title": "ISM Manufacturing PMI",
-      "kind": "macro",
-      "symbol": "SPY",
-      "impact": "medium",
-      "scheduled_at": "2026-12-01T15:00:00+00:00",
-      "blackout_start": "2026-12-01T14:55:00+00:00",
-      "blackout_end": "2026-12-01T15:15:00+00:00",
-      "forecast": "55.0",
-      "previous": "55.5"
-    },
-    {
-      "title": "JOLTS Job Openings",
-      "kind": "macro",
-      "symbol": "SPY",
-      "impact": "medium",
-      "scheduled_at": "2026-12-01T15:00:00+00:00",
-      "blackout_start": "2026-12-01T14:55:00+00:00",
-      "blackout_end": "2026-12-01T15:15:00+00:00",
-      "forecast": "7.44M",
-      "previous": "7.52M"
-    },
     {
       "title": "ECB President Lagarde Speaks",
       "kind": "macro",
