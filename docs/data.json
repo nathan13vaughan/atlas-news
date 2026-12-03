@@ -1,41 +1,19 @@
 {
-  "generated_at": "2026-12-02T15:26:05+00:00",
+  "generated_at": "2026-12-03T17:49:51+00:00",
   "next_event": {
-    "title": "ECB President Lagarde Speaks",
+    "title": "Average Hourly Earnings m/m",
     "kind": "macro",
-    "symbol": "XAUUSD",
-    "impact": "medium",
-    "scheduled_at": "2026-12-03T09:00:00+00:00",
-    "blackout_start": "2026-12-03T08:55:00+00:00",
-    "blackout_end": "2026-12-03T09:15:00+00:00",
-    "forecast": null,
-    "previous": null
+    "symbol": "SPY",
+    "impact": "high",
+    "scheduled_at": "2026-12-04T13:30:00+00:00",
+    "blackout_start": "2026-12-04T13:25:00+00:00",
+    "blackout_end": "2026-12-04T13:45:00+00:00",
+    "forecast": "0.3%",
+    "previous": "0.4%"
   },
   "in_blackout": false,
   "active_blackout": null,
   "upcoming": [
-    {
-      "title": "ECB President Lagarde Speaks",
-      "kind": "macro",
-      "symbol": "XAUUSD",
-      "impact": "medium",
-      "scheduled_at": "2026-12-03T09:00:00+00:00",
-      "blackout_start": "2026-12-03T08:55:00+00:00",
-      "blackout_end": "2026-12-03T09:15:00+00:00",
-      "forecast": null,
-      "previous": null
-    },
-    {
-      "title": "ISM Services PMI",
-      "kind": "macro",
-      "symbol": "SPY",
-      "impact": "medium",
-      "scheduled_at": "2026-12-03T15:00:00+00:00",
-      "blackout_start": "2026-12-03T14:55:00+00:00",
-      "blackout_end": "2026-12-03T15:15:00+00:00",
-      "forecast": "54.6",
-      "previous": "54.5"
-    },
     {
       "title": "Average Hourly Earnings m/m",
       "kind": "macro",
