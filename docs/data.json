@@ -1,30 +1,19 @@
 {
-  "generated_at": "2026-12-22T13:29:55+00:00",
+  "generated_at": "2026-12-22T20:12:41+00:00",
   "next_event": {
-    "title": "CB Consumer Confidence",
+    "title": "Core PCE Price Index m/m",
     "kind": "macro",
     "symbol": "SPY",
-    "impact": "medium",
-    "scheduled_at": "2026-12-22T15:00:00+00:00",
-    "blackout_start": "2026-12-22T14:55:00+00:00",
-    "blackout_end": "2026-12-22T15:15:00+00:00",
-    "forecast": "101.6",
-    "previous": "103.3"
+    "impact": "high",
+    "scheduled_at": "2026-12-23T13:30:00+00:00",
+    "blackout_start": "2026-12-23T13:25:00+00:00",
+    "blackout_end": "2026-12-23T13:45:00+00:00",
+    "forecast": "0.2%",
+    "previous": "0.3%"
   },
   "in_blackout": false,
   "active_blackout": null,
   "upcoming": [
-    {
-      "title": "CB Consumer Confidence",
-      "kind": "macro",
-      "symbol": "SPY",
-      "impact": "medium",
-      "scheduled_at": "2026-12-22T15:00:00+00:00",
-      "blackout_start": "2026-12-22T14:55:00+00:00",
-      "blackout_end": "2026-12-22T15:15:00+00:00",
-      "forecast": "101.6",
-      "previous": "103.3"
-    },
     {
       "title": "Core PCE Price Index m/m",
       "kind": "macro",
