@@ -1,19 +1,30 @@
 {
-  "generated_at": "2026-12-27T00:22:17+00:00",
+  "generated_at": "2026-12-27T06:51:09+00:00",
   "next_event": {
-    "title": "NFLX Earnings",
-    "kind": "earnings",
-    "symbol": "NFLX",
+    "title": "FOMC Meeting Minutes",
+    "kind": "macro",
+    "symbol": "SPY",
     "impact": "high",
-    "scheduled_at": "2027-01-21T21:00:00+00:00",
-    "blackout_start": null,
-    "blackout_end": null,
+    "scheduled_at": "2026-12-30T19:00:00+00:00",
+    "blackout_start": "2026-12-30T18:55:00+00:00",
+    "blackout_end": "2026-12-30T19:15:00+00:00",
     "forecast": null,
     "previous": null
   },
   "in_blackout": false,
   "active_blackout": null,
   "upcoming": [
+    {
+      "title": "FOMC Meeting Minutes",
+      "kind": "macro",
+      "symbol": "SPY",
+      "impact": "high",
+      "scheduled_at": "2026-12-30T19:00:00+00:00",
+      "blackout_start": "2026-12-30T18:55:00+00:00",
+      "blackout_end": "2026-12-30T19:15:00+00:00",
+      "forecast": null,
+      "previous": null
+    },
     {
       "title": "NFLX Earnings",
       "kind": "earnings",
